@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Terminal: Abdul Mughal, Quality Engineering Intern at TD" />
+<img src="assets/header.svg" width="100%" alt="Terminal: Abdul Mughal, Software Engineer Intern - Quality Engineering at TD Canada Trust" />
 
 <br>
 
@@ -14,12 +14,12 @@
 
 ## About
 
-Third-year Computer Science student at Western University (Minor in Software Engineering) and a Quality Engineering intern at TD. I write the tests that catch bugs before customers do, and on the side I build projects that put AI to work on real problems, from hunting down family doctors to predicting Formula 1 podiums.
+Third-year Computer Science student at Western University (Minor in Software Engineering) and a Software Engineering intern at TD. I write the tests that catch bugs before customers do, and on the side I build projects that put AI to work on real problems, from hunting down family doctors to predicting Formula 1 podiums.
 
 - **TD Canada Trust**: 200+ automated API and UI tests in Java, Selenium, Cucumber and REST Assured
 - **Shipfinex** and **Tamam** (Dubai): QA automation and Python backend work
 - **Hack Western 13**: Top 5, Sponsor Track
-- Open to internship and new grad roles in software and quality engineering
+- Open to internships in Software Engineering
 
 <br>
 
