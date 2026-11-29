@@ -16,8 +16,9 @@
 
 Third-year Computer Science student at Western University (Minor in Software Engineering) and a Software Engineering intern at TD. I write the tests that catch bugs before customers do, and on the side I build projects that put AI to work on real problems, from hunting down family doctors to predicting Formula 1 podiums.
 
-- **TD Canada Trust**: 200+ automated API and UI tests in Java, Selenium, Cucumber and REST Assured
-- **Shipfinex** and **Tamam** (Dubai): QA automation and Python backend work
+- **TD Canada Trust**: building a 200+ case automation framework in Java with shared, reusable components, plus REST API validation
+- **Tamam** (Dubai): Python backend endpoints and a vendor platform redesign
+- **Shipfinex** (Dubai): test automation that cut regression time by 40%
 - **Hack Western 13**: Top 5, Sponsor Track
 - Open to internships in Software Engineering
 
