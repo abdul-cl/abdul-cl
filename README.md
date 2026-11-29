@@ -30,7 +30,7 @@ Third-year Computer Science student at Western University (Minor in Software Eng
 <table>
 <tr>
 <td align="center"><a href="https://github.com/abdul-cl/hackwestern26"><img src="assets/carescout.svg" width="420" alt="CareScout" /></a></td>
-<td align="center"><img src="assets/f1-vegas.svg" width="420" alt="Formula 1 Race Predictor" /></td>
+<td align="center"><img src="assets/f1-las-vegas.svg" width="420" alt="Formula 1 Race Predictor" /></td>
 </tr>
 </table>
 </div>
