@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="Terminal showing Abdul Mughal, Quality Engineering Intern at TD, with passing tests">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="Terminal showing Abdul Mughal, Software Engineering Intern at TD">
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
 .l0{opacity:0;animation:l0 16s infinite}@keyframes l0{0%,0.0%{opacity:0}1.5%,94%{opacity:1}98%,100%{opacity:0}}
@@ -28,7 +28,8 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mo
 <text class="l0" x="34" y="88" font-size="16" fill="#c9d1d9"><tspan fill="#64a1f4">$</tspan> whoami</text>
 <text class="l1" x="34" y="132" font-size="16" fill="#c9d1d9"><tspan font-size="34" font-weight="700" fill="#ffffff">Abdul Mughal</tspan></text>
 <text class="l2" x="34" y="176" font-size="16" fill="#c9d1d9"><tspan fill="#64a1f4">$</tspan> cat role.txt</text>
-<text class="l3" x="34" y="206" font-size="16" fill="#c9d1d9"><tspan fill="#ffb454">Quality Engineering Intern</tspan> @ TD  |  CS @ Western University</text>
+<text class="l3" x="34" y="206" font-size="16" fill="#c9d1d9"><tspan fill="#ffb454">Software Engineering Intern</tspan> @ TD  |  CS @ Western University</text>
+<text class="l3" x="34" y="206" font-size="14" fill="#c9d1d9"><tspan fill="#ffb454">(Quality Engineering)</tspan>
 <text class="l4" x="34" y="250" font-size="16" fill="#c9d1d9"><tspan fill="#64a1f4">$</tspan> ./run_tests --all</text>
 <text class="l5" x="34" y="282" font-size="16" fill="#c9d1d9"><tspan fill="#3ddc97" font-weight="700">PASS</tspan>  200+ automated test cases written</text>
 <text class="l6" x="34" y="310" font-size="16" fill="#c9d1d9"><tspan fill="#3ddc97" font-weight="700">PASS</tspan>  34 defects stopped before production</text>
