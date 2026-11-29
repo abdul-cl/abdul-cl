@@ -20,15 +20,13 @@ London, Ontario  |  [LinkedIn](https://www.linkedin.com/in/abdul-mughal-946a1928
 
 **Formula 1 Race Predictor**: PyTorch model predicting race win probabilities and championship outcomes with 68% accuracy across 10 seasons, served through a FastAPI backend to a React dashboard.
 
-**Sign Language Recognition**: real-time sign language detection with TensorFlow (in progress).
-
 ## Technical Skills
 
 | | |
 |---|---|
 | Languages | Python, Java, C, JavaScript, SQL, HTML, CSS, Assembly |
 | Backend and Data | FastAPI, REST APIs, PostgreSQL, MySQL, Pandas, NumPy |
-| Machine Learning | PyTorch, TensorFlow |
+| Machine Learning | PyTorch |
 | Frontend | React |
 | Testing and Tooling | Selenium, Cucumber, REST Assured, TestNG, Jenkins, Jira, Git |
 
