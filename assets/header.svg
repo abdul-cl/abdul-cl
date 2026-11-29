@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="Terminal showing Abdul Mughal, Quality Engineering Intern at TD, with passing tests">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.l0{opacity:0;animation:l0 16s infinite}@keyframes l0{0%,0.0%{opacity:0}1.5%,94%{opacity:1}98%,100%{opacity:0}}
+.l1{opacity:0;animation:l1 16s infinite}@keyframes l1{0%,6.0%{opacity:0}7.5%,94%{opacity:1}98%,100%{opacity:0}}
+.l2{opacity:0;animation:l2 16s infinite}@keyframes l2{0%,14.0%{opacity:0}15.5%,94%{opacity:1}98%,100%{opacity:0}}
+.l3{opacity:0;animation:l3 16s infinite}@keyframes l3{0%,20.0%{opacity:0}21.5%,94%{opacity:1}98%,100%{opacity:0}}
+.l4{opacity:0;animation:l4 16s infinite}@keyframes l4{0%,30.0%{opacity:0}31.5%,94%{opacity:1}98%,100%{opacity:0}}
+.l5{opacity:0;animation:l5 16s infinite}@keyframes l5{0%,38.0%{opacity:0}39.5%,94%{opacity:1}98%,100%{opacity:0}}
+.l6{opacity:0;animation:l6 16s infinite}@keyframes l6{0%,45.0%{opacity:0}46.5%,94%{opacity:1}98%,100%{opacity:0}}
+.l7{opacity:0;animation:l7 16s infinite}@keyframes l7{0%,52.0%{opacity:0}53.5%,94%{opacity:1}98%,100%{opacity:0}}
+.l8{opacity:0;animation:l8 16s infinite}@keyframes l8{0%,59.0%{opacity:0}60.5%,94%{opacity:1}98%,100%{opacity:0}}
+.l9{opacity:0;animation:l9 16s infinite}@keyframes l9{0%,68.0%{opacity:0}69.5%,94%{opacity:1}98%,100%{opacity:0}}
+
+.cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.glow{animation:glow 4s ease-in-out infinite}@keyframes glow{50%{opacity:.55}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#111c2b"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1b2636" stroke-width="1"/></pattern>
+<radialGradient id="rg"><stop offset="0" stop-color="#64a1f4" stop-opacity=".22"/><stop offset="1" stop-color="#64a1f4" stop-opacity="0"/></radialGradient></defs>
+<rect x="2" y="2" width="896" height="436" rx="14" fill="url(#bg)" stroke="#2a3a52" stroke-width="2"/>
+<rect x="2" y="2" width="896" height="436" rx="14" fill="url(#grid)" opacity=".6"/>
+<rect x="2" y="2" width="896" height="40" rx="14" fill="#182233"/><rect x="2" y="28" width="896" height="14" fill="#182233"/>
+<circle cx="26" cy="22" r="6" fill="#ff5d6c"/><circle cx="48" cy="22" r="6" fill="#ffb454"/><circle cx="70" cy="22" r="6" fill="#3ddc97"/>
+<text x="450" y="27" font-size="13" fill="#6b7d96" text-anchor="middle">abdul@london-on: ~/portfolio</text>
+<circle class="glow" cx="760" cy="150" r="200" fill="url(#rg)"/>
+<text class="l0" x="34" y="88" font-size="16" fill="#c9d1d9"><tspan fill="#64a1f4">$</tspan> whoami</text>
+<text class="l1" x="34" y="132" font-size="16" fill="#c9d1d9"><tspan font-size="34" font-weight="700" fill="#ffffff">Abdul Mughal</tspan></text>
+<text class="l2" x="34" y="176" font-size="16" fill="#c9d1d9"><tspan fill="#64a1f4">$</tspan> cat role.txt</text>
+<text class="l3" x="34" y="206" font-size="16" fill="#c9d1d9"><tspan fill="#ffb454">Quality Engineering Intern</tspan> @ TD  |  CS @ Western University</text>
+<text class="l4" x="34" y="250" font-size="16" fill="#c9d1d9"><tspan fill="#64a1f4">$</tspan> ./run_tests --all</text>
+<text class="l5" x="34" y="282" font-size="16" fill="#c9d1d9"><tspan fill="#3ddc97" font-weight="700">PASS</tspan>  200+ automated test cases written</text>
+<text class="l6" x="34" y="310" font-size="16" fill="#c9d1d9"><tspan fill="#3ddc97" font-weight="700">PASS</tspan>  34 defects stopped before production</text>
+<text class="l7" x="34" y="338" font-size="16" fill="#c9d1d9"><tspan fill="#3ddc97" font-weight="700">PASS</tspan>  AI agents that browse the real web</text>
+<text class="l8" x="34" y="366" font-size="16" fill="#c9d1d9"><tspan fill="#ffb454" font-weight="700">WARN</tspan>  open_to_internships == true</text>
+<text class="l9" x="34" y="404" font-size="16" fill="#c9d1d9"><tspan fill="#64a1f4">$</tspan> <tspan class="cur">_</tspan></text>
+
+</svg>
